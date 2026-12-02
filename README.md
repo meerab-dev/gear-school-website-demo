@@ -1,6 +1,6 @@
-# Alizium School & College — Lodhran
+# Alizium Public Schools — Lodhran
 
-A responsive admissions-focused website concept for Alizium School & College in Lodhran, Punjab, Pakistan.
+A responsive admissions-focused website concept for Alizium Public Schools in Lodhran, Punjab, Pakistan.
 
 ## Preview status
 This is a demonstration concept, not an official school website. Confirm approved brand assets, campus details, class offerings, admissions process, contact information and photography before public launch.
@@ -17,7 +17,7 @@ In index.html, set WHATSAPP_NUMBER to the school's verified WhatsApp number in i
 
 ## Public references used for initial identity research
 - BISE Multan affiliated institutes directory: https://web.bisemultan.edu.pk/affiliated-institutes/ (lists Alizium Public Girls H.S.S. and Alizium Public H.S.S. for Boys at Bahawalpur Bypass, Lodhran).
-- Alizium School & College Lodhran public listing: https://www.schoolandcollegelistings.com/PK/Lodhran/279606848839846/Alizium-School-%26-College-Lodhran (lists Khanewal Road, Lodhran; contact details require direct confirmation).
+- Alizium Public Schools Lodhran public listing: https://www.schoolandcollegelistings.com/PK/Lodhran/279606848839846/Alizium-School-%26-College-Lodhran (lists Khanewal Road, Lodhran; contact details require direct confirmation).
 
 Public listings can be outdated or inconsistent. Do not treat unconfirmed contact numbers, facilities, fee details, results, staff names or admissions dates as authoritative.
 
